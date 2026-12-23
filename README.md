@@ -24,4 +24,4 @@ An intelligent financial assistant that analyzes bank statements (CSV) and provi
 ## 👤 Author
 - **Piyush Joshi**
 - **LinkedIn:** [piyush2707](https://www.linkedin.com/in/piyush2707)
-- 
+Testing pull requests.
